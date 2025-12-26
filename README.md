@@ -1,4 +1,5 @@
 Sentiment Analysis Project
+
 📌 Project Overview
 
 Sentiment analysis is the process of identifying the emotional tone behind text data.
